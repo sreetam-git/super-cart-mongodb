@@ -1,0 +1,32 @@
+{
+  "name": "super-cart-mongodb",
+  "version": "1.0.0",
+  "description": "ecommerce website",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sreetam-git/super-cart-mongodb.git"
+  },
+  "keywords": [
+    "ecommerce",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "sreetam nayak",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sreetam-git/super-cart-mongodb/issues"
+  },
+  "homepage": "https://github.com/sreetam-git/super-cart-mongodb#readme",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-ejs-layouts": "^2.5.1",
+    "nodemon": "^3.1.10"
+  }
+}
